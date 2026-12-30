@@ -102,6 +102,7 @@ For a precursor of length L and an expected epitope of length Y, one score is co
 - Records with an unsupported length or non-amino-acid content now fill the full row width instead of ending after three columns.
 - Blank lines in the fasta file no longer stop the run with an error, and sequences wrapped over several lines are read as one record.
 - Switched from xlrd to openpyxl, and from Python 2 to Python 3.
+- Ported convert_text_to_fasta.py to Python 3. Its behaviour is unchanged: it reads a plain list of peptides and writes each one as a fasta record whose identifier is the peptide itself. Blank lines are now skipped, and running it without an argument prints a usage message instead of raising an IndexError.
 
 ----------------------------------Contacts----------------------------------
 
